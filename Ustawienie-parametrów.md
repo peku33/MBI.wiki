@@ -27,4 +27,4 @@ Plink:
 * max hets in scanning window hit
 * max missing calls in scanning window hit
 * min scanning window hit rate
-# min overlap rate
+* min overlap rate
